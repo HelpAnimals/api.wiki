@@ -1,5 +1,3 @@
-# Help Animals
-
 ## Development Documentation
 
 1. UML
