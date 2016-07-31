@@ -15,7 +15,9 @@
     * Registration
     * Visualization
     * Report found
+    * Push message
   * Report found animal
     * Registration
     * Visualization
     * Report found or adopted
+    * Push message
