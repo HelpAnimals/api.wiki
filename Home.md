@@ -2,15 +2,15 @@
 
 1. [UML](https://github.com/HelpAnimals/api/wiki/UML-Diagram)
 2. User Histories
- * Sign up
- * Sign in
- * Home
- * Search
- * Chart navigation
- * Animal
-  * Registration
-  * Destroy
-  * Update
+  * Sign up
+  * Sign in
+  * Home
+  * Search
+  * Chart navigation
+  * Animal
+    * Registration
+    * Destroy
+    * Update
   * Report lost animal
     * Registration
     * Visualization
