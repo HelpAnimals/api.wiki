@@ -4,7 +4,7 @@
 2. User Histories
   * [Sign up](https://github.com/HelpAnimals/api/wiki/User-History---Sign-up)
   * [Sign in](https://github.com/HelpAnimals/api/wiki/User-History---Sign-up)
-  * Home
+  * [Home](https://github.com/HelpAnimals/api/wiki/User-History---Home)
   * Search
   * Chart navigation
   * Animal
