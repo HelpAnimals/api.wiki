@@ -1,0 +1,1 @@
+I as a user want to see in home application a map of neighborhood and point where animals was found, a input field for search animals, a button to report a lost animal and a button to report a found animal.
