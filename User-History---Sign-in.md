@@ -1,0 +1,1 @@
+I as a user want to fill the email and password field and if credentials are right, I wanna be redirected to home application.
