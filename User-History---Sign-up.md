@@ -1,1 +1,1 @@
-I, as user, want to register in Help Animals by filling the fields with my email, username and password or by clicking in facebook button instead of this and so I wanna be logged in and redirected to home application.
+I as a user want to register in Help Animals by filling the fields with my email, username and password or by clicking in facebook button instead of this and so I wanna be logged in and redirected to home application.
