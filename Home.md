@@ -2,7 +2,7 @@
 
 1. [UML](https://github.com/HelpAnimals/api/wiki/UML-Diagram)
 2. User Histories
-  * Sign up
+  * [Sign up](https://github.com/HelpAnimals/api/wiki/User-History---Sign-up)
   * Sign in
   * Home
   * Search
